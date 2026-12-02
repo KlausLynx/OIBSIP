@@ -1,0 +1,277 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    background-color: #E5E5E5;
+}
+
+.mobile-header {
+    display: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: #46A2D5;
+    border-bottom: 1.5px solid rgb(171, 168, 168);
+}
+
+.logo {
+    width: 150px;
+    height: 100px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 5rem;
+    justify-content: center;
+}
+
+.header-apply {
+    margin-right: 2rem;
+}
+
+.hero-section {
+    margin-bottom: 3rem;
+}
+
+.hero {
+    background: url(./images/hero-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+}
+
+.hero-cases {
+    border: 2px solid red;
+    border-radius: 15px;
+    padding: .5rem;
+    background-color: #E5E5E5;
+    padding-bottom: 1rem;
+}
+
+.hero-cases figure img {
+    border-radius: 15px
+}
+
+.hero-cases p {
+    font-weight: 900;
+    font-size: 16px;
+    margin-bottom: .25rem;
+}
+
+.hero-top {
+    display: flex;
+    justify-content: space-between;    
+}
+
+
+.hero-bottom {
+    display: flex;
+    justify-content: end;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.hero-bottom button {
+    align-self: flex-end;
+    background-color: #F98D3C;
+    border: none;
+    padding: .5rem;
+    width: 170px;
+    border-radius: 5px;
+}
+
+.hero-niche {
+    display: flex;
+    align-self: flex-end;
+    justify-content: end;
+}
+
+.btn {
+    background-color: #F98D3C;
+    border: none;
+    padding: .5rem;
+    width: 150px;
+    border-radius: 5px;
+}
+
+.highlight {
+    color: #006AD0;
+}
+
+.subHeadline {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+.subHeadline p {
+    font-size: 20px;
+    font-weight: 500;
+    text-align: end;
+}
+
+.submit-application {
+    margin-top: 1rem;
+    width: 200px;
+    text-align: center;
+}
+
+.main-work {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.main-work-left img {
+    width: 500px;
+}
+
+.main-work-right h2 {
+    font-size: 42px;
+    width: 400px;
+}
+
+.inline-logo {
+    display: inline-block;
+}
+
+.card-box {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    gap: 2rem;
+}
+
+.card {
+    background-color: #006AD0;
+    padding: 1rem;
+    border-radius: 10px;
+    transform: border 2s
+}
+
+.card:hover {
+    scale: 1.05;
+    border: 2px solid #F98D3C
+}
+
+.card-icon {
+    width: 40px;
+    max-width: 40px;
+    background-color: #ddd;
+    border: 1px solid white;
+    border-radius: 100%;
+    height: 40px;
+    max-height: 40px;
+    display: inline-block;
+}
+
+.desc-title {
+    font-weight: 600;
+    margin-bottom: .75rem;
+}
+
+.result-showcase {
+    overflow-y: hidden;
+}
+
+.result {
+    display: flex;
+    gap: 10px;
+}
+
+.result-section {
+    width: 89.5vw;
+    margin: auto;
+}
+
+.result-header {
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .logo {
+        width: 90px;
+        height: 40px;
+    }
+    nav ul {
+        gap: 2rem;
+        flex-direction: column;
+
+    }
+    
+    .desktop-header {
+        display: none;
+    }
+
+    .mobile-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1rem;
+    }
+
+    .mobile-header button[popovertarget] {
+        background: none;
+        border: none;
+        font-size: 1.75rem;
+        cursor: pointer;
+    }
+
+    #nav-menu {
+        position: fixed;
+        inset: 4.5rem 1.5rem auto auto; 
+        margin: 0;                      
+        padding: 1.25rem;
+        min-width: 200px;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        background-color: #ffffff;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    [popover] {
+        margin: 0.5rem 0 0;
+        padding: 1rem;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+    }
+
+    [popover] a {
+        display: block;
+        padding: 0.5rem 0;
+        text-decoration: none;
+    }
+
+    .subHeadline p {
+        font-size: 18px;
+    }
+
+    .card-box {
+        grid-template-columns: repeat(2, 200px);
+        gap: 1rem;
+    }
+
+    .main-work-left img {
+        width: 200px;
+    }
+}
